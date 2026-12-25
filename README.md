@@ -4,6 +4,7 @@ The [Community Applications](https://ca.unraid.net) templates for my apps. Each 
 
 | Template | App |
 | :-- | :-- |
+| `arrhouse.xml` | [Arrhouse](https://github.com/McGeaverBeaver/Arrhouse), a home page for the people on your Plex or Jellyfin server |
 | `freesize.xml` | [FreeSize](https://github.com/McGeaverBeaver/FreeSize), the plugin that shows where your disk space goes |
 | `freesize-hub.xml` | [FreeSize Hub](https://github.com/McGeaverBeaver/FreeSize), one dashboard for all your devices |
 
