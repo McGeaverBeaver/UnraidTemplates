@@ -19,6 +19,10 @@ Sign-in is OpenID Connect against Authentik: make an OAuth2/OpenID provider and 
   <WebUI>http://[IP]:[PORT:9090]/</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/McGeaverBeaver/UnraidTemplates/main/templates/freesize-hub.xml</TemplateURL>
   <Icon>https://raw.githubusercontent.com/McGeaverBeaver/FreeSize/HEAD/unraid/freesize-hub.png</Icon>
+  <Screenshot>https://raw.githubusercontent.com/McGeaverBeaver/FreeSize/HEAD/docs/screenshots/hub-devices.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/McGeaverBeaver/FreeSize/HEAD/docs/screenshots/hub-changes.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/McGeaverBeaver/FreeSize/HEAD/docs/screenshots/hub-alerts.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/McGeaverBeaver/FreeSize/HEAD/docs/screenshots/hub-approval.png</Screenshot>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>

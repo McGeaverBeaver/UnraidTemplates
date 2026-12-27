@@ -17,5 +17,12 @@ Free software, GPL-3.0-or-later. Runs at the lowest CPU and disk priority and st
   <Support>https://github.com/McGeaverBeaver/FreeSize/issues</Support>
   <Project>https://github.com/McGeaverBeaver/FreeSize</Project>
   <Icon>https://raw.githubusercontent.com/McGeaverBeaver/FreeSize/HEAD/unraid/freesize-hub.png</Icon>
+  <Screenshot>https://raw.githubusercontent.com/McGeaverBeaver/FreeSize/HEAD/docs/screenshots/unraid/overview.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/McGeaverBeaver/FreeSize/HEAD/docs/screenshots/unraid/map.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/McGeaverBeaver/FreeSize/HEAD/docs/screenshots/unraid/shares-and-moves.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/McGeaverBeaver/FreeSize/HEAD/docs/screenshots/unraid/docker-and-vms.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/McGeaverBeaver/FreeSize/HEAD/docs/screenshots/unraid/disk-activity.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/McGeaverBeaver/FreeSize/HEAD/docs/screenshots/unraid/quarantine.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/McGeaverBeaver/FreeSize/HEAD/docs/screenshots/unraid/settings-and-hub.png</Screenshot>
   <License>GPL-3.0-or-later</License>
 </Containers>
